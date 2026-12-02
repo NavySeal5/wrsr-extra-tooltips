@@ -1,0 +1,35 @@
+[h1]Extra Tooltips[/h1]
+
+See how fast a cargo station loads, what a water pump can do, or which excavator is better for quarrying before you buy or build.
+
+Hover over a supported building in the construction menu or a vehicle in the [b]Buy new vehicle[/b] window. A small panel beside the regular tooltip shows the extra stats that apply to that item.
+
+[h2]Buildings[/h2]
+[list]
+[*]Attractions: base cooldown and whether it applies to regular visits.
+[*]Cargo and storage: loading and unloading multipliers, non-blocking road access, and simultaneous wagon limits where defined.
+[*]Water pumps: estimated maximum flow in m³/day with large pipes, plus the number of inlet and outlet connections.
+[/list]
+
+[h2]Vehicles[/h2]
+[list]
+[*]Track builders: maximum workers, work per worker, and estimated track distance per load. The [b]~[/b] marks an estimate. Actual distance can vary by track type and construction phase.
+[*]Excavators and bulldozers: separate ratings for gravel mining, groundworks, and bulldozing. Each vehicle shows only the skills it has.
+[/list]
+
+[h2]Requirements[/h2]
+
+Built for [b]Workers & Resources: Soviet Republic 1.2.0.9[/b] on Windows x64. Requires [b]TesmioLoader 0.4.6[/b].
+
+Install TesmioLoader using the [url=https://steamcommunity.com/workshop/filedetails/?id=3773169177]loader’s installation instructions[/url]. Subscribe to Extra Tooltips and start the game with [b]tesmiolauncher.exe[/b].
+
+Extra Tooltips only adds information to the purchase and construction menus. It does not change building or vehicle stats or add data to your saves.
+
+[h2]License and source[/h2]
+
+Extra Tooltips uses the GNU General Public License, version 3 only (GPL-3.0-only).
+[url=https://github.com/NavySeal5/wrsr-extra-tooltips]Source code on GitHub[/url]
+
+[h2]Suggestions[/h2]
+
+Know of a hidden building or vehicle stat that would be useful in a tooltip? Let me know in the Workshop comments. Include the name of the building or vehicle and the stat you would like to see.
